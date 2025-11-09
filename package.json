@@ -2,3 +2,5 @@
   "name": "github-issue-helper",
   "version": "1.0.0",
   "type": "module",
+  "description": "Maintainer copilot for issue triage, duplicate detection, label sugges...",
+  "main": "src/cli.js",
