@@ -4,3 +4,6 @@
   "type": "module",
   "description": "Maintainer copilot for issue triage, duplicate detection, label sugges...",
   "main": "src/cli.js",
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test",
