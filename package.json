@@ -13,3 +13,6 @@
     "github_issue_helper": "./bin/cli.js"
   },
   "engines": {
+    "node": ">=20"
+  },
+  "author": "cnnabixx-CODEGOD <370202777+cnnabixx-CODEGOD@users.noreply.github.com>",
