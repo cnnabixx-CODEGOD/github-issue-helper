@@ -7,3 +7,9 @@ const P_DESC = 'Maintainer copilot for issue triage, duplicate detection, label 
 export async function runCli(args) {
   const program = args[0];
   switch (program) {
+    case '--help':
+    case '-h':
+    case undefined:
+      showHelp();
+      process.exit(0);
+    case 'demo':
