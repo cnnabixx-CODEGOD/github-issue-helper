@@ -42,3 +42,5 @@ Commands:
 }
 
 function runDemo() {
+  console.log(`GithubIssueHelper. Welcome to github issue helper! This is a minimal demo. Run npm start for the real CLI.`);
+}
